@@ -1,164 +1,87 @@
-![linkedin_capa_ideyas](https://github.com/ideyasit/.github/assets/45001308/032f39df-7c9c-404e-a224-f546381ba966)
+[![ideyas.it — Inovação com propósito](./capa-ideyas.png)](https://ideyas.it/)
 
-## Ei, somos ideyas! ⚓🌍 ##
+# Ei, somos ideyas! ⚓🌍
 
-**:: Inovação com propósito. ::**
+**ideyas as a platform. Since 2015 to ∞.**
 
-Somos plataforma de negócios, tecnologia e inovação.
+Somos uma plataforma de negócios, tecnologia e inovação. Construímos negócios, produtos e experiências digitais conectando estratégia, design, engenharia, dados e tecnologia para resolver problemas reais e gerar valor para pessoas e organizações.
 
-Transformamos problemas e oportunidades em negócios, produtos e experiências digitais, conectando estratégia, design, engenharia, dados e tecnologia para gerar valor real.
+Acreditamos no empreendedorismo como força de transformação e na conexão entre arte e tecnologia como essência da inovação. Construímos software B2B com visão H2H — Human to Human.
 
-Construímos software B2B com visão H2H — Human to Human. Porque, mesmo nas operações mais complexas, tecnologia continua sendo sobre pessoas tomando decisões melhores.
+## Nosso ecossistema
 
-Hoje, nosso principal foco está na logística industrial e portuária, onde estamos construindo e evoluindo a ideyas e-lineup.
+A **ideyas.it** é a organização e marca-mãe que conecta nossas competências e iniciativas de negócios.
 
+### As células ideyas
 
-## ⚓ ideyas e-lineup ##
+- **ideyas Technology** — *Engineering what matters.* Engenharia de software, arquitetura, dados, cloud e inteligência artificial.
+- **ideyas Digital** — *Connecting ideas to people.* Comunicação, growth e inteligência orientada por dados, conectando produtos, marcas, mercados e pessoas.
+- **ideyas Design** — *Design with intention.* Strategic Design, Product Design e experiências digitais pensadas a partir do contexto das pessoas.
+- **ideyas Innovation** — *Exploring what comes next.* Pesquisa, experimentação e exploração de tecnologias emergentes, produtos e novos negócios.
 
-A ideyas e-lineup é nossa plataforma SaaS B2B/H2H, AI-First, criada para apoiar operações industriais, logísticas e portuárias.
+Essas competências trabalham de forma integrada, próximas dos problemas e das oportunidades que queremos explorar.
 
-Ela nasceu próxima da operação e continua evoluindo a partir dela.
+## ideyas Platform
 
-Line-up de navios, planejamento, eventos operacionais, berços, cargas, ordens de venda, integrações, histórico operacional, indicadores e diferentes contextos da jornada portuária passam a compartilhar uma mesma camada de informação.
+A ideyas Platform é a fundação compartilhada de produto e tecnologia que estamos desenvolvendo para sustentar a evolução de produtos especializados.
 
-O objetivo é simples de explicar e desafiador de construir:
+Nossa direção é consolidar progressivamente capacidades reutilizáveis de arquitetura, dados, contexto, integrações, inteligência, confiança e experiência. A operação real orienta esse aprendizado e ajuda a identificar o que merece ser compartilhado entre produtos.
 
-dar mais contexto para quem opera e mais previsibilidade para quem decide.
+A ideyas e-lineup é hoje o principal produto em operação e o contexto em que essa fundação é construída, experimentada e validada.
 
-A plataforma evolui continuamente em direção a uma camada de inteligência operacional, conectando dados, regras de negócio, experiência, automação e IA aplicada para apoiar planejamento, antecipação de riscos e tomada de decisão.
+## ⚓ ideyas e-lineup
 
-Previsibilidade para decidir. Inteligência para evoluir.
+A ideyas e-lineup é nosso produto SaaS B2B/H2H, **AI-First, Human-centered & Human-led**, para operações industriais, logísticas e portuárias.
 
-## Nossa proposta de valor ##
+Nasceu próxima da operação e continua evoluindo a partir dela. Conecta planejamento, line-up de navios, eventos operacionais, cargas, ordens de venda, integrações e histórico em uma experiência que apoia as pessoas da operação.
 
-Acreditamos que boas plataformas operacionais precisam fazer mais do que digitalizar processos.
+O line-up é o ponto visível. O desafio que nos move é a sincronização operacional entre navios, berços, cargas, participantes, eventos e decisões.
 
-Precisam compreender contexto.
+Nossa direção é ampliar a previsibilidade e a inteligência operacional, explorando novas perspectivas de planejamento, simulação de cenários e apoio à tomada de decisão, sempre preservando a confiabilidade da operação atual.
 
-Por isso, buscamos aumentar a visibilidade da operação, conectividade entre informações, rastreabilidade, previsibilidade e capacidade de decisão, preservando aquilo que é fundamental em ambientes críticos: estabilidade, confiança e simplicidade.
+**Previsibilidade para decidir. Inteligência para evoluir.**
 
-Na prática, isso significa desenvolver tecnologia capaz de acompanhar operações reais, aprender com elas e continuar evoluindo junto com as pessoas e organizações que a utilizam.
+### Construindo junto com a indústria
 
-## Construindo junto com a indústria ##
+Em operação na Gerdau desde 2020, a ideyas e-lineup evolui em colaboração contínua com as pessoas e os desafios reais da logística industrial e portuária.
 
-A ideyas e-lineup nasceu próxima da operação e continua sendo construída nesse ambiente.
+Nossa jornada também inclui experiências de exploração com Suzano e atividades de discovery e pré-piloto com ArcelorMittal, ampliando nosso repertório em diferentes contextos industriais e portuários.
 
-Hoje, a plataforma está em operação na Gerdau, onde produto, tecnologia e operação evoluem em colaboração contínua e nos colocam em contato com desafios reais da logística industrial e portuária.
+## AI-First · Human-centered · Human-led
 
-Ao longo dessa jornada, também realizamos pilotos e explorações com empresas como Suzano e ArcelorMittal, ampliando nosso aprendizado sobre diferentes operações, contextos e necessidades da indústria.
+Esses princípios orientam a construção e a evolução de nossos produtos:
 
-Essa proximidade faz parte da forma como acreditamos que software deve ser construído: entendendo profundamente o ambiente onde a tecnologia precisa gerar valor.
+- **AI-First** — considerar a inteligência artificial desde a concepção do produto, com dados confiáveis, contexto e aplicação adequada ao problema. AI-First não significa LLM-First.
+- **Human-centered** — compreender as pessoas, suas necessidades e o ambiente em que as decisões acontecem.
+- **Human-led** — preservar o julgamento, a responsabilidade e a autoridade humana nas decisões que os exigem.
 
+Na ideyas e-lineup, buscamos desenvolver inteligência aplicada ao contexto operacional, apoiada em dados, regras de negócio e conhecimento de domínio. A inteligência precisa gerar valor real, com segurança, rastreabilidade e responsabilidade.
 
-## Produto + Design + Engenharia + Negócio ##
+## Nossa cultura de produto e engenharia
 
-Não tratamos essas disciplinas como mundos separados.
+Produto, design, engenharia, dados e negócio participam da construção desde a descoberta do problema. Valorizamos soluções simples, bem fundamentadas e sustentáveis, especialmente quando o software faz parte de operações críticas.
 
-Produto ajuda a entender o problema.
+- Segurança, integridade dos dados, confiabilidade e performance como requisitos de produto.
+- Arquitetura evolutiva, com fronteiras claras e complexidade proporcional ao problema.
+- Experimentação responsável, testes, documentação e rastreabilidade das decisões.
+- Entregas incrementais, observabilidade e aprendizado a partir do uso real.
 
-Design transforma complexidade em experiência.
+Design também é engenharia. A atenção à experiência, ao comportamento e aos detalhes faz parte da qualidade do software que construímos.
 
-Engenharia transforma decisões em software confiável.
-
-Dados ampliam nossa compreensão da operação.
-
-Negócio mantém a tecnologia conectada ao valor que precisa gerar.
-
-Esse encontro faz parte da forma como construímos a ideyas.it.
-
-Software é engenharia, mas também é cuidado com contexto, comportamento, detalhes e pessoas.
-
-## As células ideyas ##
-
-A ideyas.it funciona como uma plataforma onde diferentes competências se encontram para construir produtos, negócios e experiências.
-
-Nossas células especializadas ampliam essa capacidade:
-
-ideyas Technology
-
-Engenharia de software, arquitetura, SaaS, cloud, dados, inteligência artificial e tecnologias aplicadas à construção e evolução de produtos digitais.
-
-ideyas Design
-
-Strategic Design, Product Design, UX e experiências digitais que transformam problemas complexos em soluções mais claras, úteis e humanas.
-
-ideyas Digital
-
-Growth, conteúdo, comunicação e inteligência orientada por dados para conectar produtos, marcas, mercados e pessoas.
-
-ideyas Innovation
-
-Nosso espaço de exploração.
-
-É onde investigamos problemas, tecnologias emergentes, novos modelos de negócio e possibilidades que podem se transformar em novos produtos e experiências.
-
-Technology, Design, Digital e Innovation não funcionam como disciplinas isoladas.
-
-Elas formam o jeito ideyas de pensar, experimentar e construir.
-
-A ideyas e-lineup é hoje a principal materialização desse encontro.
-
-## AI-First, Human-First ##
-
-Enxergamos IA como uma nova camada da engenharia de software e da construção de produtos.
-
-Na ideyas e-lineup, nossa direção é aplicar inteligência artificial onde ela realmente puder melhorar a operação: descoberta de informações, análise de contexto, previsão, identificação de riscos, apoio à decisão, automação e novas formas de interação com dados.
-
-Sempre com responsabilidade, segurança, rastreabilidade e participação humana.
-
-IA precisa gerar valor real.
-
-## ideyas Innovation ##
-
-A ideyas Innovation é nossa célula de exploração e construção de novos negócios, produtos, serviços e experiências.
-
-É onde conectamos tecnologia emergente, design, engenharia, inteligência artificial e visão de negócio para investigar problemas que merecem novas respostas.
-
-Algumas ideias permanecem experimentos.
-
-Outras se transformam em produtos.
-
-A ideyas e-lineup nasceu desse movimento.
-
-## Como trabalhamos ##
+## Como trabalhamos
 
 Somos Remote First e acreditamos em autonomia com responsabilidade, comunicação aberta, confiança e colaboração próxima.
 
-Mantemos produto, engenharia e negócio próximos da realidade onde o software é utilizado.
+Trabalhamos em ciclos de descoberta, validação, construção e entrega contínua. O feedback das pessoas da operação orienta prioridades e os aprendizados de cada entrega voltam para o produto.
 
-Feedback entra no backlog.
+A curiosidade e a vontade de aprender fazem parte da nossa cultura. É assim que seguimos explorando oportunidades e construindo negócios com visão de longo prazo.
 
-Problemas reais orientam decisões.
+---
 
-Aprendizados voltam para o produto.
+**[ideyas.it](https://ideyas.it/) · Vitória, Brasil 🇧🇷**
 
-E cada entrega precisa deixar a plataforma um pouco melhor do que estava antes.
+[LinkedIn](https://www.linkedin.com/company/ideyas-it/) · [X](https://x.com/ideyasit) · [Instagram](https://www.instagram.com/ideyas.it/)
 
-## O que estamos construindo ##
+**Inovação com propósito!**
 
-Nosso trabalho com a logística portuária ainda está começando.
-
-A evolução da ideyas e-lineup amplia gradualmente sua capacidade de compreender operações, relacionar eventos, acompanhar navios e berços, interpretar dados, antecipar cenários e apoiar decisões.
-
-Nossa visão é construir uma plataforma cada vez mais preparada para atuar como uma camada de inteligência operacional portuária.
-
-Sem perder a proximidade com aquilo que deu origem a tudo isso:
-
-a operação real.
-
-## ideyas.it  |  Vitória · Brasil 🇧🇷 ##
-
-Inovação com propósito.
-
-Previsibilidade para decidir. Inteligência para evoluir. ⚓
-
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Vamos juntos construir negócios globais! ⚓🌍
